@@ -1,0 +1,1 @@
+<?php $title = 'Error'; ?><section class="narrow"><h1>Something went wrong</h1><p>The database did not respond. Check config/config.php and that schema.sql was imported, then <a href="<?= url('home') ?>">try again</a>.</p></section>
